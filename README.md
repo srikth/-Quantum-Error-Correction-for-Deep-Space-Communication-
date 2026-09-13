@@ -5,27 +5,21 @@
 
 Deep space communication systems face extreme challenges such as signal attenuation, long propagation delays, and high noise levels due to cosmic radiation and environmental interference. Ensuring reliable data transmission over such vast distances requires advanced error correction mechanisms.
 
-This project explores a **Quantum Error Correction (QEC) framework** integrated with modern computational techniques to improve communication reliability in deep space environments. By leveraging quantum information principles, the system protects quantum states and encoded information against noise and decoherence.
-
-The work combines quantum computing, communication theory, and intelligent modeling to demonstrate **robust and fault-tolerant deep space communication systems**.
-
-
+This project explores a **Quantum Error Correction (QEC) framework** integrated with modern computational techniques to improve communication reliability in deep space environments. By leveraging quantum information principles, the system protects quantum states and encoded information against noise and decoherence.The work combines quantum computing, communication theory, and intelligent modeling to demonstrate **robust and fault-tolerant deep space communication systems**.
 
 > > Objectives
 
-* Simulate noisy communication channels in deep space environments
-* Implement quantum error correction codes (QEC)
-* Model quantum noise and decoherence effects
-* Evaluate error correction performance under extreme conditions
-* Explore AI-assisted optimization of error correction strategies
+* Simulating noisy communication channels in deep space environments
+* Implementing quantum error correction codes (QEC)
+* Modeling quantum noise and decoherence effects
+* Evaluating error correction performance under extreme conditions
+* Exploring AI-assisted optimization of error correction strategies
 
 
 
 > > Background
 
-Deep space communication involves transmitting signals across astronomical distances, where noise, interference, and signal degradation significantly impact data integrity. Classical error correction techniques (e.g., Reed-Solomon, LDPC) are widely used but may face limitations in future quantum communication systems.
-
-Quantum Error Correction (QEC) provides a framework to protect quantum information from errors without directly measuring quantum states. Techniques such as Shor code, Steane code, and surface codes encode logical qubits into multiple physical qubits to detect and correct errors.
+Deep space communication involves transmitting signals across astronomical distances, where noise, interference, and signal degradation significantly impact data integrity. Classical error correction techniques (e.g., Reed-Solomon, LDPC) are widely used but may face limitations in future quantum communication systems. Quantum Error Correction (QEC) provides a framework to protect quantum information from errors without directly measuring quantum states. Techniques such as Shor code, Steane code, and surface codes encode logical qubits into multiple physical qubits to detect and correct errors.
 
 This project integrates:
 
