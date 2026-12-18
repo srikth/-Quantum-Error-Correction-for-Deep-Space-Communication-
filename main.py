@@ -1,9 +1,5 @@
 
-# ============================================================
-# AI-ASSISTED QUANTUM ERROR CORRECTION
-# Steane 7-Qubit Code
-# Deep-Space Communication Simulation
-# ============================================================
+
 
 import numpy as np
 import matplotlib.pyplot as plt
@@ -12,9 +8,7 @@ from qiskit import QuantumCircuit
 from qiskit_aer import AerSimulator
 from qiskit.quantum_info import Statevector, state_fidelity
 
-# ------------------------------------------------------------
-# 1. CONFIGURATION
-# ------------------------------------------------------------
+
 
 SHOTS = 4096
 ERROR_PROBABILITY = 0.02
@@ -24,9 +18,7 @@ simulator = AerSimulator()
 
 np.random.seed(42)
 
-# ------------------------------------------------------------
-# 2. STEANE 7-QUBIT CODE
-# ------------------------------------------------------------
+
 
 def create_steane_code():
     """
@@ -51,9 +43,7 @@ def create_steane_code():
     return qc
 
 
-# ------------------------------------------------------------
-# 3. QUANTUM NOISE MODEL
-# ------------------------------------------------------------
+
 
 def apply_bit_flip(qc, probability):
     """Apply simulated bit-flip errors."""
@@ -75,9 +65,6 @@ def apply_phase_flip(qc, probability):
     return qc
 
 
-# ------------------------------------------------------------
-# 4. SYNDROME EXTRACTION
-# ------------------------------------------------------------
 
 def extract_syndrome(error_pattern):
     """
@@ -96,9 +83,7 @@ def extract_syndrome(error_pattern):
     return syndrome
 
 
-# ------------------------------------------------------------
-# 5. ERROR CORRECTION
-# ------------------------------------------------------------
+
 
 def correct_error(error_pattern):
     """Identify and correct a single bit-flip error."""
@@ -124,9 +109,7 @@ def correct_error(error_pattern):
     return error_pattern
 
 
-# ------------------------------------------------------------
-# 6. MONTE CARLO ERROR SIMULATION
-# ------------------------------------------------------------
+
 
 def simulate_qec(trials=10000, p=0.02):
 
@@ -157,9 +140,7 @@ def simulate_qec(trials=10000, p=0.02):
     return physical_error_rate, logical_error_rate
 
 
-# ------------------------------------------------------------
-# 7. DISTANCE-DEPENDENT COMMUNICATION MODEL
-# ------------------------------------------------------------
+
 
 def channel_error_probability(distance):
 
@@ -187,9 +168,6 @@ def fidelity_model(distance, corrected=False):
     return physical_fidelity
 
 
-# ------------------------------------------------------------
-# 8. RUN SIMULATION
-# ------------------------------------------------------------
 
 print("Running Quantum Error Correction Simulation...")
 
@@ -208,9 +186,7 @@ print(
     f"Residual logical error rate: {logical_rate:.6f}"
 )
 
-# ------------------------------------------------------------
-# 9. DISTANCE VS FIDELITY
-# ------------------------------------------------------------
+
 
 distances = np.linspace(
     0,
@@ -228,9 +204,6 @@ fidelity_with = [
     for d in distances
 ]
 
-# ------------------------------------------------------------
-# 10. VISUALIZATION
-# ------------------------------------------------------------
 
 fig, axes = plt.subplots(2, 2, figsize=(13, 9))
 
